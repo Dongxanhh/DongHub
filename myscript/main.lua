@@ -2,9 +2,9 @@ local LocalizationService = game:GetService("LocalizationService")
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 local Window = Rayfield:CreateWindow({
-   Name = "DongxanhHub | DongTatKaiHgMar",
-   LoadingTitle = "Đang tải DongxanhHub...",
-   LoadingSubtitle = "by Dong Scripter",
+   Name = "DongxanhHub | Beta0.1 Menu",
+   LoadingTitle = "Loading DongxanhHub...",
+   LoadingSubtitle = "by Dong",
    ConfigurationSaving = {
       Enabled = true,
       FolderName = "DongHubConfig",
@@ -17,24 +17,13 @@ local MainTab = Window:CreateTab("BatTu", 4483362458)
 
 _G.BatTu = false
 MainTab:CreateToggle({
-   Name = "BatTu",
+   Name = "Farm Level",
    CurrentValue = false,
-   Flag = "BatTuToggle", 
+   Flag = "Farm LevelToggle", 
    Callback = function(Value)
-      _G.BatTu = Value
+      _G.Farm Level = Value
       spawn(function()
-         while _G.BatTu do
-            _G.GodMode = true
-spawn(function()
-    while _G.GodMode do
-        task.wait()
-        local c = game.Players.LocalPlayer.Character
-        if c and c:FindFirstChild("Humanoid") then
-            c.Humanoid.Health = c.Humanoid.MaxHealth
-        end
-    end
-end)
-            task.wait(0.1)
+         while _G.Farm Level)
          end 
       end)
    end,
